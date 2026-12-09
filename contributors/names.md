@@ -31,6 +31,12 @@
 - [kamalesh](https://github.com/tvmkamalesh3031-maker)
 
 [Back to top 🔝](#table-of-contents)
+## L
+
+- [Lalit Singhal](https://github.com/lalit-code)
+
+[Back to top 🔝](#table-of-contents)
+
 ## S
 - Sharon Saji
 - [Shikhar Sharma](https://github.com/shikjazz)
