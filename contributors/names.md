@@ -45,9 +45,13 @@
 
 - [Timonwa Akintokun](https://tech.timonwa.com/blog)
 
+## V
+
+- [vespry](https://github.com/vespry)
+
+[Back to top 🔝](#table-of-contents)
+
 ## Z
 - [Zack Bond](https://github.com/shivgodi7)
 
 [Back to top 🔝](#table-of-contents)
-
-- [vespry](https://github.com/vespry)
